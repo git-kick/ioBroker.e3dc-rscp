@@ -609,7 +609,7 @@ Here is a sample script for charge limit control - it is not meant for as-is usa
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
 ## License  
-Copyright (c) 2026 Ulrich Kick <iobroker@kick-web.de>  
+Copyright (c) 2026-2027 Ulrich Kick <iobroker@kick-web.de>  
 ```
 					GNU GENERAL PUBLIC LICENSE
 					   Version 3, 29 June 2007
